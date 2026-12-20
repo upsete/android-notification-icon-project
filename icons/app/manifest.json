@@ -5439,5 +5439,12 @@
     "format": "png",
     "overlay": false,
     "contributors": "KIITTID"
+  },
+  "com.bettergi.pocket": {
+    "label": "BetterGI",
+    "format": "png",
+    "color": "#C9A36A",
+    "overlay": false,
+    "contributors": "upsete"
   }
 }
