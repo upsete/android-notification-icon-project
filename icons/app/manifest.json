@@ -5440,6 +5440,13 @@
     "overlay": false,
     "contributors": "KIITTID"
   },
+  "com.xproducer.yingshiai": {
+    "label": "MiniMax Code",
+    "format": "png",
+    "color": "#60A5FA",
+    "overlay": false,
+    "contributors": "巫友"
+  },
   "com.bettergi.pocket": {
     "label": "BetterGI",
     "format": "png",
