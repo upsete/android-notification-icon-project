@@ -81,6 +81,7 @@
       "en": "Xiaomi Cloud Backup",
       "zh-CN": "小米云备份"
     },
+    "overlay": true,
     "contributors": "upsete"
   },
   "com.android.thememanager": {
