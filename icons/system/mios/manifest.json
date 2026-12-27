@@ -75,6 +75,14 @@
     "overlay": false,
     "contributors": "fankes, jasongzy, upsete"
   },
+  "com.miui.cloudbackup": {
+    "target": "com.miui.cloudservice",
+    "label": {
+      "en": "Xiaomi Cloud Backup",
+      "zh-CN": "小米云备份"
+    },
+    "contributors": "upsete"
+  },
   "com.android.thememanager": {
     "label": {
       "en": "Themes",
